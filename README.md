@@ -69,16 +69,37 @@ Smart-Hospital-Management-System/
 │   ├── middleware/
 │   ├── models/
 │   ├── routes/
+│   ├── frontend/
+│   │   └── js/
+│   ├── package.json
+│   ├── package-lock.json
 │   └── server.js
 │
 ├── frontend/
 │   ├── css/
 │   ├── js/
-│   └── HTML pages
+│   ├── admin-notifications.html
+│   ├── appointments.html
+│   ├── doctor-dashboard.html
+│   ├── doctor-appointments.html
+│   ├── doctor-medical-records.html
+│   ├── doctor-notifications.html
+│   ├── patient-dashboard.html
+│   ├── patient-appointments.html
+│   ├── patient-medical-records.html
+│   ├── patient-profile.html
+│   ├── patient-notifications.html
+│   ├── patient-change-password.html
+│   ├── doctors.html
+│   ├── patients.html
+│   ├── medical-records.html
+│   ├── reports.html
+│   ├── login.html
+│   └── index.html
 │
-├── .gitignore
 ├── package.json
 ├── package-lock.json
+├── .gitignore
 └── README.md
 ```
 
