@@ -125,9 +125,20 @@ npm install
 
 ### 4. Configure Environment Variables
 
-Create a `.env` file inside the backend folder and configure the required environment variables.
+Create a `.env` file inside the `backend` folder and add the following environment variables:
 
-Do not upload your `.env` file or secret credentials to GitHub.
+```env
+PORT=5000
+NODE_ENV=development
+JWT_SECRET=your_secret_key
+JWT_EXPIRES_IN=1d
+FRONTEND_URL=http://localhost:5500
+```
+
+**Note:**
+- Replace `your_secret_key` with a strong, private secret key.
+- Never upload your `.env` file or secret credentials to GitHub.
+- Configure the environment variables before starting the backend server.
 
 ### 5. Start the Backend Server
 
@@ -148,6 +159,7 @@ Open the frontend using a local development server, such as the VS Code Live Ser
 ## Database
 
 MongoDB is used to store application data, including:
+
 - Users
 - Doctors
 - Patients
