@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Medical Records | Smart Hospital</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/patient-dashboard.css">
+    <link rel="stylesheet" href="css/patient-appointments.css">
+    <link rel="stylesheet" href="css/patient-medical-records.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <aside class="sidebar">
+
+            <h2>Patient Panel</h2>
+
+            <nav>
+                <a href="patient-dashboard.html">Dashboard</a>
+
+                <a href="patient-appointments.html">My Appointments</a>
+
+                <a href="patient-medical-records.html" class="active">
+                    My Medical Records
+                </a>
+            </nav>
+
+            <button id="logoutBtn">Logout</button>
+
+        </aside>
+
+        <main class="main-content">
+
+            <header class="topbar">
+                <h1>My Medical Records</h1>
+                <p>View your medical history and treatment records</p>
+            </header>
+
+            <section class="table-container">
+
+                <h2>Medical History</h2>
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Doctor Name</th>
+                            <th>Diagnosis</th>
+                            <th>Symptoms</th>
+                            <th>Treatment</th>
+                            <th>Prescription</th>
+                            <th>Notes</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="medicalRecordsTableBody">
+
+                        <tr>
+                            <td colspan="6">Loading medical records...</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="js/patient-medical-records.js"></script>
+
+</body>
+</html>

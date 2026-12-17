@@ -1,0 +1,218 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Patient Dashboard - Smart Hospital</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/patient-dashboard.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <h2>Smart Hospital</h2>
+
+            <nav>
+                <a href="patient-dashboard.html" class="active">
+                    Dashboard
+                </a>
+
+                <a href="patient-appointments.html">
+                    My Appointments
+                </a>
+
+                <a href="patient-medical-records.html">
+                    My Medical Records
+                </a>
+
+                <a href="patient-notifications.html">
+                    Notifications
+                    <span id="notificationBadge" class="notification-badge" style="display:none;">0</span>
+                </a>
+
+                <a href="patient-profile.html">
+                    My Profile
+                </a>
+
+                <a href="patient-change-password.html">
+                    Change Password
+                </a>
+            </nav>
+
+            <button id="logoutBtn">Logout</button>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Topbar -->
+            <header class="topbar">
+
+                <div>
+                    <h2>Patient Dashboard</h2>
+                    <p>Smart Hospital Management System</p>
+                </div>
+
+                <div class="patient-info">
+                    <span id="patientName">Patient</span>
+                </div>
+
+            </header>
+
+            <!-- Welcome Section -->
+            <section class="page-heading">
+
+                <h2>Welcome Back!</h2>
+
+                <p>
+                    Manage your appointments and access
+                    your medical information easily.
+                </p>
+
+            </section>
+
+            <!-- Dashboard Statistics -->
+            <section class="dashboard-cards">
+
+                <div class="card appointment-card">
+                    <h3>My Appointments</h3>
+                    <p id="totalAppointments">0</p>
+                    <span>All your appointments</span>
+                </div>
+
+                <div class="card medical-card">
+                    <h3>My Medical Records</h3>
+                    <p id="totalMedicalRecords">0</p>
+                    <span>Your medical information</span>
+                </div>
+
+                <div class="card notification-card">
+                    <h3>Unread Notifications</h3>
+                    <p id="totalUnreadNotifications">0</p>
+                    <span>Your unread messages</span>
+                </div>
+
+            </section>
+
+            <!-- Recent Appointments -->
+            <section class="dashboard-section recent-appointments">
+
+                <h2>Recent Appointments</h2>
+
+                <p>
+                    View your latest hospital appointments.
+                </p>
+
+                <div class="table-container">
+
+                    <table class="appointments-table">
+
+                        <thead>
+                            <tr>
+                                <th>Doctor</th>
+                                <th>Specialization</th>
+                                <th>Date</th>
+                                <th>Time</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="recentAppointmentsBody">
+
+                            <tr>
+                                <td colspan="5">
+                                    Loading appointments...
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+                <a href="patient-appointments.html"
+                   class="view-all-link">
+                    View All Appointments
+                </a>
+
+            </section>
+
+            <!-- Quick Access -->
+            <section class="dashboard-section">
+
+                <h2>Quick Access</h2>
+
+                <p>
+                    Quickly access your hospital services.
+                </p>
+
+                <div class="quick-access-cards">
+
+                    <a href="patient-appointments.html"
+                       class="quick-card">
+                        <h3>My Appointments</h3>
+                        <p>View and manage your appointments.</p>
+                    </a>
+
+                    <a href="patient-medical-records.html"
+                       class="quick-card">
+                        <h3>Medical Records</h3>
+                        <p>View your diagnosis and treatment records.</p>
+                    </a>
+
+                    <a href="patient-notifications.html"
+                       class="quick-card">
+                        <h3>Notifications</h3>
+                        <p>View your hospital notifications.</p>
+                    </a>
+
+                    <a href="patient-profile.html"
+                       class="quick-card">
+                        <h3>My Profile</h3>
+                        <p>View and update your personal information.</p>
+                    </a>
+
+                    <a href="patient-change-password.html"
+                       class="quick-card">
+                        <h3>Change Password</h3>
+                        <p>Keep your account secure.</p>
+                    </a>
+
+                </div>
+
+            </section>
+
+            <!-- Hospital Information -->
+            <section class="dashboard-section hospital-overview">
+
+                <h2>Hospital Information</h2>
+
+                <p>
+                    Welcome to Smart Hospital Management System.
+                    You can manage your appointments, access your
+                    medical records, and update your profile
+                    from your patient dashboard.
+                </p>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="js/patient-dashboard.js"></script>
+
+</body>
+</html>
+```

@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Hospital - Doctors Management</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/doctors.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2>Smart Hospital</h2>
+
+            <nav>
+                <a href="index.html">Dashboard</a>
+                <a href="doctors.html" class="active">Doctors</a>
+                <a href="patients.html">Patients</a>
+                <a href="appointments.html">Appointments</a>
+                <a href="medical-records.html">Medical Records</a>
+            </nav>
+
+            <button id="logoutBtn" class="logout-btn">
+                Logout
+            </button>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <header class="topbar">
+                <div>
+                    <h1>Doctors Management</h1>
+                    <p>Manage hospital doctors</p>
+                </div>
+
+                <span class="admin-label">Administrator</span>
+            </header>
+
+            <!-- Doctors Section -->
+            <section class="welcome-section">
+
+                <div class="page-heading">
+                    <div>
+                        <h2>All Doctors</h2>
+                        <p>View and manage registered doctors.</p>
+                    </div>
+
+                    <button type="button" id="addDoctorBtn">
+                        + Add Doctor
+                    </button>
+                </div>
+
+                <p id="message" role="status"></p>
+
+                <!-- Doctors Table -->
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Full Name</th>
+                                <th>Email</th>
+                                <th>Specialization</th>
+                                <th>Experience</th>
+                                <th>Availability</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="doctorsTableBody">
+                            <tr>
+                                <td colspan="6">Loading doctors...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </section>
+
+        </main>
+    </div>
+
+    <!-- Add / Edit Doctor Modal -->
+    <div id="doctorModal" class="modal" aria-hidden="true">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h2 id="modalTitle">Add New Doctor</h2>
+
+                <button
+                    type="button"
+                    id="closeModalBtn"
+                    aria-label="Close"
+                >
+                    &times;
+                </button>
+            </div>
+
+            <form id="doctorForm">
+
+                <div class="form-group">
+                    <label for="fullName">Full Name</label>
+                    <input
+                        type="text"
+                        id="fullName"
+                        required
+                        minlength="3"
+                        maxlength="50"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        required
+                    >
+                </div>
+
+                <div class="form-group" id="passwordGroup">
+                    <label for="password">Temporary Password</label>
+                    <input
+                        type="password"
+                        id="password"
+                        minlength="8"
+                        autocomplete="new-password"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input
+                        type="tel"
+                        id="phone"
+                        required
+                        pattern="\+?[0-9]{9,15}"
+                        placeholder="+251..."
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="specialization">Specialization</label>
+                    <input
+                        type="text"
+                        id="specialization"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="qualification">Qualification</label>
+                    <input
+                        type="text"
+                        id="qualification"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="experience">Experience (Years)</label>
+                    <input
+                        type="number"
+                        id="experience"
+                        min="0"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="consultationFee">Consultation Fee</label>
+                    <input
+                        type="number"
+                        id="consultationFee"
+                        min="0"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="bio">Biography</label>
+                    <textarea
+                        id="bio"
+                        maxlength="500"
+                        rows="4"
+                        placeholder="Enter doctor's biography..."
+                    ></textarea>
+                </div>
+
+                <div class="form-actions">
+
+                    <button
+                        type="button"
+                        id="cancelBtn"
+                    >
+                        Cancel
+                    </button>
+
+                    <button
+                        type="submit"
+                        id="saveDoctorBtn"
+                    >
+                        Save Doctor
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+    </div>
+
+    <script src="js/doctors.js"></script>
+
+</body>
+</html>

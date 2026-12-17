@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Hospital - Reports & Analytics</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/patient-notifications.css">
+    <link rel="stylesheet" href="css/reports.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <h2>Smart Hospital</h2>
+
+            <nav>
+                <a href="index.html">Dashboard</a>
+                <a href="doctors.html">Doctors</a>
+                <a href="patients.html">Patients</a>
+                <a href="appointments.html">Appointments</a>
+                <a href="medical-records.html">Medical Records</a>
+
+                <a href="admin-notifications.html">
+                    Notifications
+                    <span id="sidebarUnreadCount" class="notification-badge">0</span>
+                </a>
+
+                <a href="reports.html" class="active">
+                    Reports & Analytics
+                </a>
+            </nav>
+
+            <button id="logoutBtn" class="logout-btn">
+                Logout
+            </button>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Topbar -->
+            <header class="topbar">
+                <div>
+                    <h1>Reports & Analytics</h1>
+                    <p>Hospital performance and appointment reports</p>
+                </div>
+
+                <span class="admin-label">Administrator</span>
+            </header>
+
+            <!-- Export Buttons -->
+            <div class="report-actions">
+
+                <button
+                    type="button"
+                    class="export-btn"
+                    onclick="window.print()">
+                    Download PDF
+                </button>
+
+                <button
+                    type="button"
+                    class="export-btn csv-btn"
+                    onclick="exportReportsCSV()">
+                    Export CSV
+                </button>
+
+            </div>
+
+            <!-- Printable Report -->
+            <div id="printableReport">
+
+                <h2 class="print-title">
+                    Smart Hospital Management System
+                </h2>
+
+                <p class="print-subtitle">
+                    Hospital Reports & Analytics
+                </p>
+
+                <!-- Hospital Statistics -->
+                <section class="report-section">
+
+                    <h2>Hospital Statistics</h2>
+
+                    <div class="stats-container">
+
+                        <div class="stat-card doctors">
+                            <h3>Total Doctors</h3>
+                            <p id="totalDoctors">0</p>
+                        </div>
+
+                        <div class="stat-card patients">
+                            <h3>Total Patients</h3>
+                            <p id="totalPatients">0</p>
+                        </div>
+
+                        <div class="stat-card appointments">
+                            <h3>Total Appointments</h3>
+                            <p id="totalAppointments">0</p>
+                        </div>
+
+                        <div class="stat-card records">
+                            <h3>Total Medical Records</h3>
+                            <p id="totalMedicalRecords">0</p>
+                        </div>
+
+                    </div>
+
+                </section>
+
+                <!-- Appointment Statistics -->
+                <section class="report-section">
+
+                    <h2>Appointment Status Report</h2>
+
+                    <div class="appointment-status-grid">
+
+                        <div class="status-card pending">
+                            <h3>Pending</h3>
+                            <p id="pendingAppointments">0</p>
+                        </div>
+
+                        <div class="status-card approved">
+                            <h3>Approved</h3>
+                            <p id="approvedAppointments">0</p>
+                        </div>
+
+                        <div class="status-card completed">
+                            <h3>Completed</h3>
+                            <p id="completedAppointments">0</p>
+                        </div>
+
+                        <div class="status-card cancelled">
+                            <h3>Cancelled</h3>
+                            <p id="cancelledAppointments">0</p>
+                        </div>
+
+                        <div class="status-card rejected">
+                            <h3>Rejected</h3>
+                            <p id="rejectedAppointments">0</p>
+                        </div>
+
+                    </div>
+
+                </section>
+
+                <!-- Report Information -->
+                <section class="report-section">
+
+                    <h2>Report Information</h2>
+
+                    <p id="reportMessage">
+                        Loading hospital reports...
+                    </p>
+
+                </section>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/reports.js"></script>
+
+</body>
+</html>

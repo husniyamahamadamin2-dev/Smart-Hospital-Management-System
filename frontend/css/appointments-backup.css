@@ -1,0 +1,125 @@
+
+.page-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.page-heading h2 {
+    margin-bottom: 8px;
+}
+
+.page-heading p {
+    color: #777;
+}
+
+#addAppointmentBtn {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#addAppointmentBtn:hover {
+    background-color: #1d4ed8;
+}
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    background-color: white;
+    border-radius: 8px;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 850px;
+}
+
+th,
+td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+th {
+    background-color: #f5f7fb;
+    color: #333;
+}
+
+td {
+    color: #555;
+}
+
+tr:hover {
+    background-color: #f9fafb;
+}
+
+#message {
+    margin: 15px 0;
+    font-weight: bold;
+}
+
+.status {
+    padding: 6px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+.status.Pending {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.status.Approved {
+    background-color: #d1e7dd;
+    color: #0f5132;
+}
+
+.status.Completed {
+    background-color: #cfe2ff;
+    color: #084298;
+}
+
+.status.Cancelled {
+    background-color: #f8d7da;
+    color: #842029;
+}
+
+.action-btn {
+    padding: 7px 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 2px;
+}
+
+.edit-btn {
+    background-color: #2563eb;
+    color: white;
+}
+
+.cancel-btn {
+    background-color: #dc2626;
+    color: white;
+}
+
+@media (max-width: 650px) {
+    .page-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    #addAppointmentBtn {
+        width: 100%;
+    }
+}

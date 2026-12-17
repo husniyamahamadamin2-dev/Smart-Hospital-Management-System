@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Appointments | Smart Hospital</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/patient-dashboard.css">
+    <link rel="stylesheet" href="css/doctor-appointments.css">
+    <link rel="stylesheet" href="css/patient-appointments.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+
+        <aside class="sidebar">
+            <h2>Patient Panel</h2>
+
+            <nav>
+                <a href="patient-dashboard.html">Dashboard</a>
+                <a href="patient-appointments.html" class="active">
+                    My Appointments
+                </a>
+                <a href="patient-medical-records.html">
+                    My Medical Records
+                </a>
+            </nav>
+
+            <button id="logoutBtn">Logout</button>
+        </aside>
+
+        <main class="main-content">
+
+            <header class="topbar">
+                <h1>My Appointments</h1>
+                <p>View your hospital appointments</p>
+            </header>
+
+            <section class="table-container">
+                <h2>Appointment History</h2>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Doctor Name</th>
+                            <th>Specialization</th>
+                            <th>Date</th>
+                            <th>Time</th>
+                            <th>Reason</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="appointmentsTableBody">
+                        <tr>
+                            <td colspan="6">Loading appointments...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="js/patient-appointments.js"></script>
+
+</body>
+</html>

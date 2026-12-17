@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Medical Records - Smart Hospital</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/doctor-dashboard.css">
+    <link rel="stylesheet" href="css/doctor-appointments.css">
+    <link rel="stylesheet" href="css/doctor-medical-records.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+
+        <aside class="sidebar">
+            <h2>Smart Hospital</h2>
+
+            <nav>
+                <a href="doctor-dashboard.html">Dashboard</a>
+                <a href="doctor-appointments.html">My Appointments</a>
+                <a href="doctor-medical-records.html" class="active">
+                    My Medical Records
+                </a>
+            </nav>
+
+            <button id="logoutBtn">Logout</button>
+        </aside>
+
+        <main class="main-content">
+
+            <header class="topbar">
+                <h2>My Medical Records</h2>
+                <span id="doctorName">Doctor</span>
+            </header>
+
+            <section class="page-heading">
+                <h2>Medical Records Created by Me</h2>
+                <p>View medical records you have created for your patients.</p>
+            </section>
+
+            <section class="records-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Patient Name</th>
+                            <th>Diagnosis</th>
+                            <th>Symptoms</th>
+                            <th>Treatment</th>
+                            <th>Prescription</th>
+                            <th>Notes</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="medicalRecordsTableBody">
+                        <tr>
+                            <td colspan="6">Loading medical records...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="js/doctor-medical-records.js"></script>
+
+</body>
+</html>

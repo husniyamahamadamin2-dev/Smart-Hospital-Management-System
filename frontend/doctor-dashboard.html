@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Dashboard - Smart Hospital</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/doctor-dashboard.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+
+        <aside class="sidebar">
+            <h2>Smart Hospital</h2>
+
+            <nav>
+                <a href="doctor-dashboard.html" class="active">Dashboard</a>
+                <a href="doctor-appointments.html">My Appointments</a>
+                <a href="doctor-medical-records.html">My Medical Records</a>
+
+                <a href="doctor-notifications.html">
+                    Notifications
+                    <span id="sidebarUnreadCount"
+                        style="background:#e74c3c;color:white;padding:2px 7px;border-radius:12px;margin-left:5px;display:none;">
+                        0
+                    </span>
+                </a>
+            </nav>
+
+            <button id="logoutBtn">Logout</button>
+        </aside>
+
+        <main class="main-content">
+
+            <header class="topbar">
+                <h2>Doctor Dashboard</h2>
+                <span id="doctorName">Doctor</span>
+            </header>
+
+            <section class="page-heading">
+                <h2>Welcome, Doctor!</h2>
+                <p>Manage your appointments, medical records and notifications.</p>
+            </section>
+
+            <section class="dashboard-cards">
+
+                <div class="card">
+                    <h3>Total Appointments</h3>
+                    <p id="totalAppointments">0</p>
+                </div>
+
+                <div class="card pending-card">
+                    <h3>Pending Appointments</h3>
+                    <p id="pendingAppointments">0</p>
+                </div>
+
+                <div class="card approved-card">
+                    <h3>Approved Appointments</h3>
+                    <p id="approvedAppointments">0</p>
+                </div>
+
+                <div class="card completed-card">
+                    <h3>Completed Appointments</h3>
+                    <p id="completedAppointments">0</p>
+                </div>
+
+                <div class="card medical-card">
+                    <h3>My Medical Records</h3>
+                    <p id="totalMedicalRecords">0</p>
+                </div>
+
+            </section>
+
+            <section class="dashboard-section">
+                <h2>Notifications Overview</h2>
+                <p>
+                    You have
+                    <strong id="dashboardUnreadCount">0</strong>
+                    unread notifications.
+                </p>
+                <a href="doctor-notifications.html">View Notifications</a>
+            </section>
+
+            <section class="dashboard-section">
+                <h2>Quick Access</h2>
+                <p>Quickly access your main activities.</p>
+
+                <div class="quick-access-cards">
+
+                    <a href="doctor-appointments.html" class="quick-card">
+                        <h3>My Appointments</h3>
+                        <p>View and manage your assigned patient appointments.</p>
+                    </a>
+
+                    <a href="doctor-medical-records.html" class="quick-card">
+                        <h3>My Medical Records</h3>
+                        <p>View and manage medical records for your patients.</p>
+                    </a>
+
+                    <a href="doctor-notifications.html" class="quick-card">
+                        <h3>Notifications</h3>
+                        <p>View your appointment updates and notifications.</p>
+                    </a>
+
+                </div>
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="js/doctor-dashboard.js"></script>
+
+</body>
+</html>

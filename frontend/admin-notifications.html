@@ -1,0 +1,135 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Notifications - Smart Hospital</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/appointments.css">
+    <link rel="stylesheet" href="css/patient-notifications.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <h2>Smart Hospital</h2>
+
+            <nav>
+                <a href="index.html">Dashboard</a>
+
+                <a href="doctors.html">Doctors</a>
+
+                <a href="patients.html">Patients</a>
+
+                <a href="appointments.html">Appointments</a>
+
+                <a href="medical-records.html">Medical Records</a>
+
+                <a href="admin-notifications.html" class="active">
+                    Notifications
+                    <span id="sidebarUnreadCount" class="notification-badge">
+                        0
+                    </span>
+                </a>
+            </nav>
+
+            <button id="logoutBtn">Logout</button>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Topbar -->
+            <header class="topbar">
+
+                <div>
+                    <h2>Admin Notifications</h2>
+                    <p>Smart Hospital Management System</p>
+                </div>
+
+                <div class="admin-info">
+                    <span id="adminName">Administrator</span>
+                </div>
+
+            </header>
+
+            <!-- Page Heading -->
+            <section class="notification-heading">
+
+                <h2>Notifications</h2>
+
+                <p>
+                    Stay updated about appointments
+                    and hospital activities.
+                </p>
+
+            </section>
+
+            <!-- Notification Statistics -->
+            <section class="notification-summary">
+
+                <div class="notification-stat-card">
+
+                    <h3>Total Notifications</h3>
+
+                    <p id="totalNotifications">0</p>
+
+                </div>
+
+                <div class="notification-stat-card unread-stat">
+
+                    <h3>Unread Notifications</h3>
+
+                    <p id="unreadNotifications">0</p>
+
+                </div>
+
+            </section>
+
+            <!-- Notification Actions -->
+            <section class="notifications-section">
+
+                <div class="notifications-header">
+
+                    <div>
+                        <h2>All Notifications</h2>
+                        <p>View your latest hospital updates.</p>
+                    </div>
+
+                    <button id="markAllReadBtn">
+                        Mark All as Read
+                    </button>
+
+                </div>
+
+                <!-- Notifications List -->
+                <div id="notificationsList">
+
+                    <div class="notification-loading">
+                        Loading notifications...
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/admin-notifications.js"></script>
+
+</body>
+
+</html>
+```

@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Hospital - Admin Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/patient-notifications.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <h2>Smart Hospital</h2>
+
+            <nav>
+                <a href="index.html" class="active">Dashboard</a>
+
+                <a href="doctors.html">Doctors</a>
+
+                <a href="patients.html">Patients</a>
+
+                <a href="appointments.html">Appointments</a>
+
+                <a href="medical-records.html">Medical Records</a>
+
+                <a href="admin-notifications.html">
+                    Notifications
+                    <span id="sidebarUnreadCount" class="notification-badge">
+                        0
+                    </span>
+                </a>
+
+                <a href="reports.html">Reports & Analytics</a>
+            </nav>
+
+            <button id="logoutBtn" class="logout-btn">
+                Logout
+            </button>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Topbar -->
+            <header class="topbar">
+
+                <div>
+                    <h1>Admin Dashboard</h1>
+                    <p>Welcome to Smart Hospital Management System</p>
+                </div>
+
+                <span class="admin-label">Administrator</span>
+
+            </header>
+
+            <!-- Statistics Cards -->
+            <section class="stats-container">
+
+                <div class="stat-card doctors">
+                    <h3>Total Doctors</h3>
+                    <p id="totalDoctors">0</p>
+                </div>
+
+                <div class="stat-card patients">
+                    <h3>Total Patients</h3>
+                    <p id="totalPatients">0</p>
+                </div>
+
+                <div class="stat-card appointments">
+                    <h3>Total Appointments</h3>
+                    <p id="totalAppointments">0</p>
+                </div>
+
+                <div class="stat-card records">
+                    <h3>Total Medical Records</h3>
+                    <p id="totalMedicalRecords">0</p>
+                </div>
+
+            </section>
+
+            <!-- Hospital Overview -->
+            <section class="welcome-section">
+
+                <h2>Hospital Overview</h2>
+
+                <p>
+                    Manage doctors, patients, appointments and medical
+                    records from one place.
+                </p>
+
+            </section>
+
+            <!-- Notifications Overview -->
+            <section class="welcome-section">
+
+                <h2>Notifications Overview</h2>
+
+                <p>
+                    You have
+                    <strong id="dashboardUnreadCount">0</strong>
+                    unread notifications.
+                </p>
+
+                <a href="admin-notifications.html">
+                    View Notifications
+                </a>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/dashboard.js"></script>
+
+</body>
+
+</html>

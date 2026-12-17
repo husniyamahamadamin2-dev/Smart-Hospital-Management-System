@@ -1,0 +1,91 @@
+
+/* ==========================================
+   PATIENT MEDICAL RECORDS PAGE
+========================================== */
+
+.main-content {
+    flex: 1;
+    padding: 30px;
+    min-width: 0;
+}
+
+.topbar {
+    margin-bottom: 30px;
+}
+
+.topbar h1 {
+    color: #173b57;
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.topbar p {
+    color: #64748b;
+    font-size: 15px;
+}
+
+.table-container {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+    overflow-x: auto;
+}
+
+.table-container h2 {
+    color: #173b57;
+    margin-bottom: 20px;
+    font-size: 21px;
+}
+
+table {
+    width: 100%;
+    min-width: 850px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+thead {
+    background: #eaf3f8;
+}
+
+th {
+    color: #173b57;
+    font-weight: 600;
+    padding: 15px;
+    white-space: nowrap;
+}
+
+td {
+    padding: 15px;
+    color: #475569;
+    border-bottom: 1px solid #e2e8f0;
+    vertical-align: top;
+}
+
+tbody tr:hover {
+    background: #f8fafc;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .main-content {
+        padding: 15px;
+    }
+
+    .topbar h1 {
+        font-size: 23px;
+    }
+
+    .table-container {
+        padding: 15px;
+    }
+
+    .table-container h2 {
+        font-size: 19px;
+    }
+}

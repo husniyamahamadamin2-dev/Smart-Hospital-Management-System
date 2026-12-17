@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Dashboard - Smart Hospital</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/doctor-dashboard.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+
+        <aside class="sidebar">
+            <h2>Smart Hospital</h2>
+
+            <nav>
+                <a href="doctor-dashboard.html" class="active">
+                    Dashboard
+                </a>
+
+                <a href="doctor-appointments.html">
+                    My Appointments
+                </a>
+
+                <a href="doctor-medical-records.html">
+                    My Medical Records
+                </a>
+            </nav>
+
+            <button id="logoutBtn">Logout</button>
+        </aside>
+
+        <main class="main-content">
+
+            <header class="topbar">
+                <h2>Doctor Dashboard</h2>
+                <span id="doctorName">Doctor</span>
+            </header>
+
+            <section class="page-heading">
+                <h2>Welcome, Doctor!</h2>
+                <p>Manage your appointments and medical records.</p>
+            </section>
+
+            <section class="dashboard-cards">
+
+                <div class="card">
+                    <h3>My Appointments</h3>
+                    <p id="totalAppointments">0</p>
+                </div>
+
+                <div class="card">
+                    <h3>My Medical Records</h3>
+                    <p id="totalMedicalRecords">0</p>
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="js/doctor-dashboard.js"></script>
+
+</body>
+</html>

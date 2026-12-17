@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appointments Management - Smart Hospital</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/appointments.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+
+        <aside class="sidebar">
+            <h2>Smart Hospital</h2>
+
+            <nav>
+                <a href="index.html">Dashboard</a>
+                <a href="doctors.html">Doctors</a>
+                <a href="patients.html">Patients</a>
+                <a href="appointments.html" class="active">Appointments</a>
+                <a href="medical-records.html">Medical Records</a>
+            </nav>
+
+            <button id="logoutBtn">Logout</button>
+        </aside>
+
+        <main class="main-content">
+
+            <header class="topbar">
+                <h2>Appointments Management</h2>
+                <span>Administrator</span>
+            </header>
+
+            <section class="page-heading">
+                <div>
+                    <h2>All Appointments</h2>
+                    <p>View and manage patient appointments.</p>
+                </div>
+
+                <button id="addAppointmentBtn">
+                    + Add Appointment
+                </button>
+            </section>
+
+            <div id="message"></div>
+
+            <section class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Patient Name</th>
+                            <th>Doctor Name</th>
+                            <th>Date</th>
+                            <th>Time</th>
+                            <th>Reason</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="appointmentsTableBody">
+                        <tr>
+                            <td colspan="7">Loading appointments...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="js/appointments.js"></script>
+</body>
+</html>

@@ -1,0 +1,275 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f7fb;
+    color: #333;
+}
+
+.dashboard-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 250px;
+    background: #123b5d;
+    color: white;
+    padding: 25px 15px;
+}
+
+.sidebar h2 {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 14px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background: #1d638f;
+}
+
+#logoutBtn {
+    width: 100%;
+    padding: 13px;
+    margin-top: 25px;
+    border: none;
+    border-radius: 6px;
+    background: #dc3545;
+    color: white;
+    cursor: pointer;
+}
+
+#logoutBtn:hover {
+    background: #b52a37;
+}
+
+.main-content {
+    flex: 1;
+    padding: 35px;
+}
+
+.topbar {
+    margin-bottom: 30px;
+}
+
+.topbar h1 {
+    color: #123b5d;
+    margin-bottom: 10px;
+}
+
+.topbar p {
+    color: #777;
+}
+
+.profile-container {
+    background: white;
+    max-width: 850px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.profile-container h2 {
+    color: #123b5d;
+    margin-bottom: 25px;
+}
+
+.profile-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+.profile-item {
+    padding: 15px;
+    background: #f4f7fb;
+    border-radius: 8px;
+}
+
+.profile-item label {
+    display: block;
+    color: #555;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.profile-item p {
+    color: #123b5d;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 768px) {
+    .dashboard-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+
+    .main-content {
+        padding: 20px;
+    }
+
+    .profile-details {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Profile heading */
+.profile-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.profile-heading h2 {
+    margin-bottom: 0;
+}
+
+#editProfileBtn {
+    background: #123b5d;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#editProfileBtn:hover {
+    background: #1d638f;
+}
+
+/* Edit Profile Form */
+.edit-profile-form {
+    margin-top: 30px;
+    padding: 25px;
+    background: #f4f7fb;
+    border-radius: 10px;
+    border: 1px solid #dce5ee;
+}
+
+.edit-profile-form[hidden] {
+    display: none;
+}
+
+.edit-profile-form h2 {
+    color: #123b5d;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+    background: white;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #1d638f;
+    box-shadow: 0 0 4px rgba(29, 99, 143, 0.2);
+}
+
+/* Form buttons */
+.form-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.form-buttons button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#saveProfileBtn {
+    background: #198754;
+    color: white;
+}
+
+#saveProfileBtn:hover {
+    background: #146c43;
+}
+
+#saveProfileBtn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#cancelEditBtn {
+    background: #6c757d;
+    color: white;
+}
+
+#cancelEditBtn:hover {
+    background: #565e64;
+}
+
+/* Success and error messages */
+.success-message {
+    color: #198754;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.error-message {
+    color: #dc3545;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+    .profile-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .form-buttons {
+        flex-direction: column;
+    }
+
+    .form-buttons button {
+        width: 100%;
+    }
+
+    .edit-profile-form {
+        padding: 18px;
+    }
+}

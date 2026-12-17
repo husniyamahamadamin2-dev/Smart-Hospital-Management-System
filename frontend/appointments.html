@@ -1,0 +1,175 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appointments Management - Smart Hospital</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/appointments.css">
+</head>
+<body>
+
+<div class="dashboard-container">
+
+    <aside class="sidebar">
+        <h2>Smart Hospital</h2>
+
+        <nav>
+            <a href="index.html">Dashboard</a>
+            <a href="doctors.html">Doctors</a>
+            <a href="patients.html">Patients</a>
+            <a href="appointments.html" class="active">Appointments</a>
+            <a href="medical-records.html">Medical Records</a>
+            <a href="admin-notifications.html">Notifications</a>
+        </nav>
+
+        <button id="logoutBtn">Logout</button>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <h2>Appointments Management</h2>
+            <span>Administrator</span>
+        </header>
+
+        <section class="page-heading">
+            <div>
+                <h2>All Appointments</h2>
+                <p>View and manage patient appointments.</p>
+            </div>
+
+            <button id="addAppointmentBtn">
+                + Add Appointment
+            </button>
+        </section>
+
+        <div id="message"></div>
+
+        <!-- Appointment Search -->
+        <div class="appointment-search">
+            <input
+                type="text"
+                id="searchAppointment"
+                placeholder="Search patient, doctor or status..."
+            >
+        </div>
+
+        <!-- Appointments Table -->
+        <section class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Patient Name</th>
+                        <th>Doctor Name</th>
+                        <th>Date</th>
+                        <th>Time</th>
+                        <th>Reason</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="appointmentsTableBody">
+                    <tr>
+                        <td colspan="7">Loading appointments...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+</div>
+
+<!-- ADD / EDIT APPOINTMENT MODAL -->
+<div id="appointmentModal" class="appointment-modal">
+
+    <div class="appointment-modal-content">
+
+        <div class="modal-header">
+            <h2 id="modalTitle">Add Appointment</h2>
+            <button type="button" id="closeModalBtn" class="close-modal">
+                &times;
+            </button>
+        </div>
+
+        <form id="appointmentForm">
+
+            <input type="hidden" id="appointmentId">
+
+            <div class="form-group">
+                <label for="patient">Select Patient</label>
+                <select id="patient" required>
+                    <option value="">Loading patients...</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="doctor">Select Doctor</label>
+                <select id="doctor" required>
+                    <option value="">Loading doctors...</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="appointmentDate">Appointment Date</label>
+                <input type="date" id="appointmentDate" required>
+            </div>
+
+            <div class="form-group">
+                <label for="appointmentTime">Appointment Time</label>
+                <input type="time" id="appointmentTime" required>
+            </div>
+
+            <div class="form-group">
+                <label for="reason">Reason for Appointment</label>
+                <textarea
+                    id="reason"
+                    rows="3"
+                    maxlength="500"
+                    placeholder="Enter appointment reason"
+                    required
+                ></textarea>
+            </div>
+
+            <div class="form-group" id="statusGroup">
+                <label for="status">Appointment Status</label>
+                <select id="status">
+                    <option value="Pending">Pending</option>
+                    <option value="Approved">Approved</option>
+                    <option value="Completed">Completed</option>
+                    <option value="Cancelled">Cancelled</option>
+                    <option value="Rejected">Rejected</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="notes">Additional Notes</label>
+                <textarea
+                    id="notes"
+                    rows="2"
+                    placeholder="Optional notes"
+                ></textarea>
+            </div>
+
+            <div class="modal-actions">
+                <button type="submit" id="saveAppointmentBtn">
+                    Save Appointment
+                </button>
+
+                <button type="button" id="cancelModalBtn">
+                    Cancel
+                </button>
+            </div>
+
+        </form>
+    </div>
+</div>
+
+<script src="js/appointments.js"></script>
+
+</body>
+</html>
+```

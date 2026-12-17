@@ -1,0 +1,187 @@
+
+/* Reports & Analytics */
+
+.report-section {
+    margin-top: 30px;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.report-section h2 {
+    color: #123b55;
+    margin-bottom: 25px;
+    font-size: 21px;
+}
+
+/* Appointment Status Grid */
+
+.appointment-status-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.status-card {
+    background: #f8fafc;
+    padding: 22px;
+    border-radius: 10px;
+    border-left: 5px solid #718096;
+    min-width: 0;
+}
+
+.status-card h3 {
+    color: #718096;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.status-card p {
+    font-size: 30px;
+    font-weight: bold;
+    color: #263238;
+}
+
+.status-card.pending {
+    border-left-color: #f39c12;
+}
+
+.status-card.approved {
+    border-left-color: #3498db;
+}
+
+.status-card.completed {
+    border-left-color: #27ae60;
+}
+
+.status-card.cancelled {
+    border-left-color: #e74c3c;
+}
+
+.status-card.rejected {
+    border-left-color: #8e44ad;
+}
+
+#reportMessage {
+    color: #718096;
+    line-height: 1.6;
+}
+
+/* Responsive Design */
+
+@media (max-width: 1100px) {
+    .appointment-status-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 650px) {
+    .report-section {
+        padding: 20px;
+    }
+
+    .appointment-status-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+/* PDF EXPORT BUTTON */
+.report-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin: 20px 0;
+}
+
+.export-btn {
+    background: #123b55;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.export-btn:hover {
+    background: #1c7892;
+}
+
+/* PRINT / PDF STYLING */
+.print-title,
+.print-subtitle {
+    display: none;
+}
+
+@media print {
+
+    body {
+        background: white !important;
+    }
+
+    .sidebar,
+    .topbar,
+    .report-actions {
+        display: none !important;
+    }
+
+    .dashboard-container {
+        display: block !important;
+    }
+
+    .main-content {
+        width: 100% !important;
+        padding: 10px !important;
+        margin: 0 !important;
+    }
+
+    #printableReport {
+        width: 100%;
+    }
+
+    .print-title,
+    .print-subtitle {
+        display: block !important;
+        text-align: center;
+        color: #123b55;
+    }
+
+    .report-section {
+        box-shadow: none !important;
+        border: 1px solid #ddd;
+        break-inside: avoid;
+        margin-bottom: 20px;
+    }
+
+    .stats-container {
+        grid-template-columns: repeat(2, 1fr) !important;
+    }
+
+    .appointment-status-grid {
+        grid-template-columns: repeat(3, 1fr) !important;
+    }
+}
+/* CSV EXPORT BUTTON */
+.csv-btn {
+    background: #198754;
+    margin-left: 10px;
+}
+
+.csv-btn:hover {
+    background: #146c43;
+}
+
+/* EXPORT BUTTONS */
+.report-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+@media print {
+    .csv-btn,
+    .export-btn {
+        display: none !important;
+    }
+}

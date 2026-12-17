@@ -1,0 +1,215 @@
+
+/* ==========================================
+   PATIENT NOTIFICATIONS PAGE
+========================================== */
+
+.notification-heading {
+    margin-bottom: 25px;
+}
+
+.notification-heading h2 {
+    color: #123b5d;
+    margin-bottom: 8px;
+}
+
+.notification-heading p {
+    color: #718096;
+}
+
+/* Notification Summary */
+
+.notification-summary {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    margin-bottom: 30px;
+}
+
+.notification-stat-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    border-left: 5px solid #2186a3;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.notification-stat-card h3 {
+    color: #718096;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.notification-stat-card p {
+    color: #2186a3;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.unread-stat {
+    border-left-color: #e59b25;
+}
+
+.unread-stat p {
+    color: #e59b25;
+}
+
+/* Notifications Section */
+
+.notifications-section {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.notifications-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.notifications-header h2 {
+    color: #123b5d;
+    margin-bottom: 8px;
+}
+
+.notifications-header p {
+    color: #718096;
+}
+
+#markAllReadBtn {
+    background: #2186a3;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+#markAllReadBtn:hover {
+    background: #17677f;
+}
+
+#markAllReadBtn:disabled {
+    background: #a0aec0;
+    cursor: not-allowed;
+}
+
+/* Individual Notification */
+
+.notification-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    margin-bottom: 15px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-left: 5px solid #2186a3;
+    border-radius: 9px;
+}
+
+.notification-item.unread {
+    background: #edf7fa;
+    border-left-color: #e59b25;
+}
+
+.notification-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.notification-content h3 {
+    color: #123b5d;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.notification-content p {
+    color: #475569;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.notification-date {
+    color: #718096;
+    font-size: 12px;
+}
+
+.notification-label {
+    display: inline-block;
+    padding: 4px 9px;
+    border-radius: 15px;
+    font-size: 11px;
+    font-weight: bold;
+    background: #dbeafe;
+    color: #1d4ed8;
+    margin-bottom: 8px;
+}
+
+.notification-item.unread .notification-label {
+    background: #fef3c7;
+    color: #a16207;
+}
+
+/* Mark as Read Button */
+
+.mark-read-btn {
+    background: #20a477;
+    color: white;
+    border: none;
+    padding: 9px 13px;
+    border-radius: 6px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.mark-read-btn:hover {
+    background: #16845f;
+}
+
+.read-label {
+    color: #20a477;
+    font-size: 13px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* Loading and Empty Messages */
+
+.notification-loading,
+.notification-empty {
+    padding: 35px 15px;
+    text-align: center;
+    color: #718096;
+    background: #f8fafc;
+    border-radius: 8px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 700px) {
+    .notification-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .notifications-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .notification-item {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .mark-read-btn,
+    .read-label {
+        align-self: flex-start;
+    }
+}
