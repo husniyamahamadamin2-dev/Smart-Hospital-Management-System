@@ -183,6 +183,7 @@ body {
     }
 }
 
+/* Mobile Responsive Design */
 @media (max-width: 650px) {
     .dashboard-container {
         flex-direction: column;
@@ -192,19 +193,30 @@ body {
         flex: none;
         width: 100%;
         min-width: 0;
-        padding: 20px;
+        padding: 15px;
     }
 
     .sidebar h2 {
-        margin-bottom: 20px;
+        margin-bottom: 15px;
     }
 
     .sidebar nav {
-        gap: 5px;
+        flex-direction: row;
+        gap: 8px;
+        width: 100%;
+        overflow-x: auto;
+        padding-bottom: 8px;
+    }
+
+    .sidebar nav a {
+        flex: 0 0 auto;
+        width: auto;
+        padding: 10px 13px;
     }
 
     .logout-btn {
-        margin-top: 20px;
+        margin-top: 10px;
+        width: 100%;
     }
 
     .main-content {
@@ -223,5 +235,9 @@ body {
 
     .stats-container {
         grid-template-columns: 1fr;
+    }
+
+    .welcome-section {
+        padding: 20px;
     }
 }
