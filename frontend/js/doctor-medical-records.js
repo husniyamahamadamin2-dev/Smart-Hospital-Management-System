@@ -9,6 +9,7 @@ const doctorName = document.getElementById("doctorName");
 
 const showAddRecordBtn = document.getElementById("showAddRecordBtn");
 const addRecordForm = document.getElementById("addRecordForm");
+const medicalRecordForm = document.getElementById("medicalRecordForm");
 const cancelRecordBtn = document.getElementById("cancelRecordBtn");
 const patientSelect = document.getElementById("patient");
 
@@ -26,7 +27,7 @@ if (doctorName) {
 // Load patients assigned to this doctor
 async function loadDoctorPatients() {
     try {
-        const response = await fetch(`${API_URL}/patients/doctor/my`, {
+       const response = await fetch(`${API_URL}/patients/doctor/my`, {
             headers: {
                 Authorization: `Bearer ${token}`
             }
@@ -158,11 +159,11 @@ if (cancelRecordBtn && addRecordForm) {
 }
 
 // Create Medical Record
-if (addRecordForm) {
-    addRecordForm.addEventListener("submit", async (event) => {
+if (medicalRecordForm) {
+    medicalRecordForm.addEventListener("submit", async (event) => {
         event.preventDefault();
 
-        const saveButton = addRecordForm.querySelector(
+        const saveButton = medicalRecordForm.querySelector(
             'button[type="submit"]'
         );
 
@@ -209,7 +210,7 @@ if (addRecordForm) {
 
             alert("Medical record added successfully!");
 
-            addRecordForm.reset();
+            medicalRecordForm.reset();
             addRecordForm.style.display = "none";
 
             await loadMedicalRecords();
