@@ -23,11 +23,11 @@ router.post(
     createDoctor
 );
 
-// Admin only: Get all doctors
+// Admin and Patient: Get all doctors
 router.get(
     "/",
     protect,
-    authorizeRoles("admin"),
+    authorizeRoles("admin", "patient"),
     getAllDoctors
 );
 

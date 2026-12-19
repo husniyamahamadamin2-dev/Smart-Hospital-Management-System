@@ -35,10 +35,84 @@
 
             <header class="topbar">
                 <h1>My Appointments</h1>
-                <p>View your hospital appointments</p>
+                <p>View and manage your hospital appointments</p>
             </header>
 
+            <!-- Book Appointment Button -->
+            <section class="booking-header">
+                <div>
+                    <h2>Appointment Management</h2>
+                    <p>Book a new appointment with a doctor.</p>
+                </div>
+
+                <button type="button" id="showBookingForm">
+                    + Book Appointment
+                </button>
+            </section>
+
+            <!-- Booking Form -->
+            <section class="booking-form-container" id="bookingFormContainer" hidden>
+
+                <h2>Book a New Appointment</h2>
+
+                <form id="bookingForm">
+
+                    <div class="form-group">
+                        <label for="doctor">Select Doctor</label>
+                        <select id="doctor" name="doctor" required>
+                            <option value="">Loading doctors...</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="appointmentDate">Appointment Date</label>
+                        <input
+                            type="date"
+                            id="appointmentDate"
+                            name="appointmentDate"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="appointmentTime">Appointment Time</label>
+                        <input
+                            type="time"
+                            id="appointmentTime"
+                            name="appointmentTime"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="reason">Reason for Appointment</label>
+                        <textarea
+                            id="reason"
+                            name="reason"
+                            rows="4"
+                            placeholder="Explain why you need an appointment..."
+                            required
+                        ></textarea>
+                    </div>
+
+                    <p id="bookingMessage" role="status"></p>
+
+                    <div class="booking-actions">
+                        <button type="submit" id="submitBookingBtn">
+                            Submit Appointment
+                        </button>
+
+                        <button type="button" id="closeBookingForm">
+                            Cancel
+                        </button>
+                    </div>
+
+                </form>
+            </section>
+
+            <!-- Appointment History -->
             <section class="table-container">
+
                 <h2>Appointment History</h2>
 
                 <table>
@@ -59,6 +133,7 @@
                         </tr>
                     </tbody>
                 </table>
+
             </section>
 
         </main>
