@@ -1,9 +1,10 @@
-
 /* Doctor Medical Records Page */
 
 .records-container {
     width: 100%;
+    max-width: 100%;
     overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
     background: white;
     padding: 20px;
     border-radius: 10px;
@@ -26,6 +27,7 @@
     padding: 15px;
     text-align: left;
     border-bottom: 1px solid #e2e8f0;
+    vertical-align: top;
 }
 
 .records-container th {
@@ -43,6 +45,19 @@
 
 @media (max-width: 768px) {
     .records-container {
+        width: 100%;
+        max-width: 100%;
         padding: 10px;
+        overflow-x: auto;
+    }
+
+    .records-container table {
+        min-width: 950px;
+    }
+
+    .records-container th,
+    .records-container td {
+        padding: 10px;
+        font-size: 12px;
     }
 }
