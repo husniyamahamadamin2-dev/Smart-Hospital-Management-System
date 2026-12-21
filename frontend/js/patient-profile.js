@@ -1,4 +1,3 @@
-
 const token = localStorage.getItem("token");
 const user = JSON.parse(localStorage.getItem("user") || "null");
 
@@ -22,6 +21,16 @@ const editEmergencyContact = document.getElementById("editEmergencyContact");
 
 // Store current patient information
 let currentPatient = null;
+
+// Display date without timezone conversion
+function formatDate(dateValue) {
+    if (!dateValue) return "Not available";
+
+    const datePart = dateValue.split("T")[0];
+    const [year, month, day] = datePart.split("-");
+
+    return `${day}/${month}/${year}`;
+}
 
 // Display logged-in patient's profile
 async function loadPatientProfile() {
@@ -54,10 +63,9 @@ async function loadPatientProfile() {
         document.getElementById("phone").textContent =
             patient.user?.phone || user.phone || "Not available";
 
+        // Correct Date of Birth display
         document.getElementById("dateOfBirth").textContent =
-            patient.dateOfBirth
-                ? new Date(patient.dateOfBirth).toLocaleDateString()
-                : "Not available";
+            formatDate(patient.dateOfBirth);
 
         document.getElementById("gender").textContent =
             patient.gender || "Not available";
@@ -85,7 +93,7 @@ editProfileBtn.addEventListener("click", () => {
     }
 
     editDateOfBirth.value = currentPatient.dateOfBirth
-        ? new Date(currentPatient.dateOfBirth).toISOString().split("T")[0]
+        ? currentPatient.dateOfBirth.split("T")[0]
         : "";
 
     editGender.value = currentPatient.gender || "";
