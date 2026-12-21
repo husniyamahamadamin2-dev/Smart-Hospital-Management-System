@@ -1,12 +1,12 @@
 # Smart Hospital Management System
 
-A web-based hospital management application designed to simplify hospital operations and improve communication between administrators, doctors, and patients.
+A full-stack web-based hospital management application designed to simplify hospital operations and improve communication between administrators, doctors, and patients.
 
 ## Project Overview
 
-The Smart Hospital Management System is a full-stack web application developed to manage hospital activities digitally. It provides separate functionalities for administrators, doctors, and patients, helping to improve hospital management and patient services.
+The Smart Hospital Management System provides separate dashboards and functionalities for administrators, doctors, and patients. It helps manage hospital activities digitally and improves communication between users.
 
-**Project Status:** In Progress 🚧
+**Project Status:** Core Features Implemented — Final Review in Progress.
 
 ## Technologies Used
 
@@ -18,12 +18,14 @@ The Smart Hospital Management System is a full-stack web application developed t
 ### Backend
 - Node.js
 - Express.js
+- JSON Web Token (JWT)
+- bcryptjs
 
 ### Database
 - MongoDB
 - Mongoose
 
-### Tools
+### Development Tools
 - Visual Studio Code
 - Postman
 - Git and GitHub
@@ -32,28 +34,27 @@ The Smart Hospital Management System is a full-stack web application developed t
 
 ### Authentication and Authorization
 - User registration and login
-- Password encryption
+- Password hashing
 - JWT-based authentication
 - Role-based access control
 
 ### Admin Module
-- Manage doctors
-- Manage patients
-- Manage appointments
-- Manage medical records
+- Manage doctors and patients
+- Manage appointments and medical records
 - View dashboard statistics
+- Manage notifications
 
 ### Doctor Module
-- View appointments
-- Manage appointments
+- View and manage appointments
+- Approve and complete appointments
 - Create and manage medical records
-- View patient-related information
+- View patient information
 - Receive notifications
 
 ### Patient Module
 - Manage personal profile
 - Book appointments
-- View appointments
+- View appointment status
 - View medical records
 - Receive notifications
 - Change password
@@ -62,43 +63,20 @@ The Smart Hospital Management System is a full-stack web application developed t
 
 ```text
 Smart-Hospital-Management-System/
-│
 ├── backend/
 │   ├── config/
 │   ├── controllers/
 │   ├── middleware/
 │   ├── models/
 │   ├── routes/
-│   ├── frontend/
-│   │   └── js/
 │   ├── package.json
 │   ├── package-lock.json
 │   └── server.js
-│
 ├── frontend/
 │   ├── css/
 │   ├── js/
-│   ├── admin-notifications.html
-│   ├── appointments.html
-│   ├── doctor-dashboard.html
-│   ├── doctor-appointments.html
-│   ├── doctor-medical-records.html
-│   ├── doctor-notifications.html
-│   ├── patient-dashboard.html
-│   ├── patient-appointments.html
-│   ├── patient-medical-records.html
-│   ├── patient-profile.html
-│   ├── patient-notifications.html
-│   ├── patient-change-password.html
-│   ├── doctors.html
-│   ├── patients.html
-│   ├── medical-records.html
-│   ├── reports.html
-│   ├── login.html
-│   └── index.html
-│
-├── package.json
-├── package-lock.json
+│   └── HTML pages
+├── backup/
 ├── .gitignore
 └── README.md
 ```
@@ -125,41 +103,35 @@ npm install
 
 ### 4. Configure Environment Variables
 
-Create a `.env` file inside the `backend` folder and add the following environment variables:
+Create a `.env` file inside the `backend` folder and add the following configuration:
 
 ```env
 PORT=5000
 NODE_ENV=development
-JWT_SECRET=your_secret_key
+JWT_SECRET=your_strong_private_secret
 JWT_EXPIRES_IN=1d
 FRONTEND_URL=http://localhost:5500
 ```
 
-**Note:**
-- Replace `your_secret_key` with a strong, private secret key.
-- Never upload your `.env` file or secret credentials to GitHub.
-- Configure the environment variables before starting the backend server.
+Replace the example JWT secret with a strong private secret. Never upload your `.env` file to GitHub.
 
 ### 5. Start the Backend Server
 
 ```bash
-node server.js
+npm start
 ```
 
-The backend server runs on:
+The backend server runs at:
 
-```text
-http://localhost:5000
-```
+`http://localhost:5000`
 
 ### 6. Open the Frontend
 
-Open the frontend using a local development server, such as the VS Code Live Server extension.
+Open the `frontend` folder in Visual Studio Code and run the application using the Live Server extension.
 
 ## Database
 
-MongoDB is used to store application data, including:
-
+MongoDB is used to store and manage:
 - Users
 - Doctors
 - Patients
@@ -167,12 +139,14 @@ MongoDB is used to store application data, including:
 - Medical Records
 - Notifications
 
+Make sure MongoDB is installed and running before starting the backend server.
+
 ## Developer
 
 **GitHub:** [husniyamahamadamin2-dev](https://github.com/husniyamahamadamin2-dev)
 
 **Repository:** [Smart Hospital Management System](https://github.com/husniyamahamadamin2-dev/Smart-Hospital-Management-System)
 
-## Project Status
+---
 
-This project is currently under development. Additional improvements, features, and testing will be added as development continues.
+Developed using HTML, CSS, JavaScript, Node.js, Express.js, and MongoDB.
